@@ -93,4 +93,4 @@ def to_float(value, default=0.0):
 
 
 def norm(value):
-    return (
+    return ()
