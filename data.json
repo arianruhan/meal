@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-02T16:22:13.188219+00:00",
+  "generated_at": "2026-12-02T16:50:23.036953+00:00",
   "meal_rate": 89.1667,
   "grand_total_meal": 36.0,
   "total_bazar_cost": 3210.0,
-  "total_deposit": 1500.0,
-  "total_due": -8060.0,
-  "current_balance": -3860.0,
+  "total_deposit": 4500.0,
+  "total_due": -5060.0,
+  "current_balance": -860.0,
   "people": [
     {
       "name": "Al-Amin",
@@ -796,8 +796,8 @@
       },
       "total_meals": 3.0,
       "personal_cost": 902.5,
-      "deposit": 0.0,
-      "balance": -902.5,
+      "deposit": 3000.0,
+      "balance": 2097.5,
       "khalar": 420.0,
       "gas": 215.0,
       "electricity": 0.0,
