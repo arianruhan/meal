@@ -438,8 +438,10 @@ let nextTick = null;
 let countdownTimer = null;
 
 function fmtTk(n){
-  const sign = n < 0 ? "-" : "";
-  const v = Math.abs(n).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
+  const value = Number(n);
+  const safeValue = Number.isFinite(value) ? value : 0;
+  const sign = safeValue < 0 ? "-" : "";
+  const v = Math.abs(safeValue).toLocaleString('en-US', {minimumFractionDigits:2, maximumFractionDigits:2});
   return sign + v;
 }
 
@@ -488,17 +490,20 @@ function renderStats(data){
     </div>
     <div class="stat">
       <div class="label">Wifi Bill</div>
-      <div class="value">৳${data.wifi_bill}</div>
+      <div class="value">৳${fmtTk(data.wifi_bill)}</div>
+      <div class="sub">total mess WiFi expense</div>
       
     </div>
     <div class="stat">
       <div class="label">Gas Bill</div>
-      <div class="value">৳${data.total_gas_bill}</div>
+      <div class="value">৳${fmtTk(data.total_gas_bill)}</div>
+      <div class="sub">total mess gas expense</div>
   
     </div>
         <div class="stat">
       <div class="label">Electricity Bill</div>
-      <div class="value">৳${data.electricity_total}</div>
+      <div class="value">৳${fmtTk(data.electricity_total)}</div>
+      <div class="sub">total mess electricity expense</div>
       
     </div>
   `;
