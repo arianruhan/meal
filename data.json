@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-02T12:33:40.244311+00:00",
-  "meal_rate": 49.5167,
-  "grand_total_meal": 480.0,
-  "total_bazar_cost": 23768.0,
-  "total_deposit": 28975.0,
-  "total_due": -4288.0,
-  "current_balance": 32.0,
+  "generated_at": "2026-12-02T12:49:48.590647+00:00",
+  "meal_rate": 91.7143,
+  "grand_total_meal": 35.0,
+  "total_bazar_cost": 3210.0,
+  "total_deposit": 0.0,
+  "total_due": -9560.0,
+  "current_balance": -5360.0,
   "people": [
     {
       "name": "Al-Amin",
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "2": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "3": {
           "breakfast": 0.0,
@@ -30,135 +30,135 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "5": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 3.5,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 3.5
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "9": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "10": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "11": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "12": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "13": {
-          "breakfast": 1.0,
-          "lunch": 3.5,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 4.0
+          "total": 0.0
         },
         "14": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 0.5,
-          "total": 1.5
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "15": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
           "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.0
+          "dinner": 0.0,
+          "total": 0.0
         },
         "18": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "19": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "20": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "21": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "22": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "24": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "26": {
           "breakfast": 0.0,
@@ -168,27 +168,27 @@
         },
         "27": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "28": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "29": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "30": {
           "breakfast": 0.0,
-          "lunch": 2.0,
-          "dinner": 1.0,
-          "total": 3.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -197,29 +197,29 @@
           "total": 0.0
         }
       },
-      "total_meals": 46.0,
-      "personal_cost": 3303.64,
-      "deposit": 3025.0,
-      "balance": -278.64,
+      "total_meals": 4.0,
+      "personal_cost": 1001.86,
+      "deposit": 0.0,
+      "balance": -1001.86,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 230.6909090909091,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Arafat",
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "2": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "3": {
           "breakfast": 0.0,
@@ -229,87 +229,87 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "5": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "8": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "9": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "10": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "11": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "12": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "13": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "14": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "15": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
-          "breakfast": 1.0,
+          "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.5
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "18": {
           "breakfast": 0.0,
@@ -318,76 +318,76 @@
           "total": 0.0
         },
         "19": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "20": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "21": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "22": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "24": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "26": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "27": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "28": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "29": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "30": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -396,29 +396,29 @@
           "total": 0.0
         }
       },
-      "total_meals": 52.0,
-      "personal_cost": 3411.14,
-      "deposit": 1500.0,
-      "balance": -1911.14,
+      "total_meals": 4.0,
+      "personal_cost": 1001.86,
+      "deposit": 0.0,
+      "balance": -1001.86,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 41.09090909090909,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Ariyan",
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "2": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "3": {
           "breakfast": 0.0,
@@ -428,21 +428,21 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "5": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
@@ -451,58 +451,58 @@
           "total": 0.0
         },
         "8": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "9": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "10": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "11": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "12": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 3.0,
-          "total": 4.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "13": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 3.0,
-          "total": 4.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "14": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 0.5,
-          "total": 1.5
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "15": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "17": {
           "breakfast": 0.0,
@@ -512,51 +512,51 @@
         },
         "18": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "19": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "20": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "21": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "22": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "24": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "26": {
           "breakfast": 0.0,
@@ -566,27 +566,27 @@
         },
         "27": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "28": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "29": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "30": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -595,29 +595,29 @@
           "total": 0.0
         }
       },
-      "total_meals": 39.0,
-      "personal_cost": 2957.02,
-      "deposit": 2000.0,
-      "balance": -957.02,
+      "total_meals": 4.0,
+      "personal_cost": 1001.86,
+      "deposit": 0.0,
+      "balance": -1001.86,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 230.6909090909091,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Didar",
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "2": {
           "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "dinner": 1.0,
+          "total": 1.0
         },
         "3": {
           "breakfast": 0.0,
@@ -627,21 +627,21 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "5": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
@@ -651,75 +651,75 @@
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "9": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "10": {
           "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.0
+          "dinner": 0.0,
+          "total": 0.0
         },
         "11": {
           "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.0
+          "dinner": 0.0,
+          "total": 0.0
         },
         "12": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "13": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "14": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "15": {
           "breakfast": 0.0,
-          "lunch": 2.0,
-          "dinner": 2.0,
-          "total": 4.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "18": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "19": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "20": {
           "breakfast": 0.0,
@@ -734,58 +734,58 @@
           "total": 0.0
         },
         "22": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "24": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "26": {
-          "breakfast": 1.0,
+          "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.5
+          "dinner": 0.0,
+          "total": 0.0
         },
         "27": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "28": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "29": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "30": {
-          "breakfast": 1.0,
-          "lunch": 2.0,
-          "dinner": 1.0,
-          "total": 3.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -794,29 +794,29 @@
           "total": 0.0
         }
       },
-      "total_meals": 42.5,
-      "personal_cost": 2940.73,
-      "deposit": 3400.0,
-      "balance": 459.27,
+      "total_meals": 3.0,
+      "personal_cost": 910.14,
+      "deposit": 0.0,
+      "balance": -910.14,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 41.09090909090909,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Durjoy",
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "2": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "3": {
           "breakfast": 0.0,
@@ -826,165 +826,165 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "5": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "8": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "9": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "10": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "11": {
-          "breakfast": 1.0,
+          "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.5
+          "dinner": 0.0,
+          "total": 0.0
         },
         "12": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "13": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "14": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "15": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "18": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "19": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "20": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "21": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "22": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "24": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "26": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "27": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "28": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "29": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "30": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -993,29 +993,29 @@
           "total": 0.0
         }
       },
-      "total_meals": 55.5,
-      "personal_cost": 3584.45,
-      "deposit": 3000.0,
-      "balance": -584.45,
+      "total_meals": 4.0,
+      "personal_cost": 1001.86,
+      "deposit": 0.0,
+      "balance": -1001.86,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 41.09090909090909,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Helal",
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "2": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "3": {
           "breakfast": 0.0,
@@ -1025,27 +1025,27 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "5": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "8": {
           "breakfast": 0.0,
@@ -1055,123 +1055,123 @@
         },
         "9": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "10": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "11": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "12": {
           "breakfast": 0.0,
-          "lunch": 2.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 2.0
+          "total": 0.0
         },
         "13": {
           "breakfast": 0.0,
-          "lunch": 6.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 6.0
+          "total": 0.0
         },
         "14": {
           "breakfast": 0.0,
-          "lunch": 2.0,
-          "dinner": 2.0,
-          "total": 4.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "15": {
           "breakfast": 0.0,
-          "lunch": 2.0,
-          "dinner": 2.0,
-          "total": 4.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
           "breakfast": 0.0,
-          "lunch": 2.0,
-          "dinner": 2.0,
-          "total": 4.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
           "breakfast": 0.0,
-          "lunch": 2.0,
-          "dinner": 2.0,
-          "total": 4.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "18": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 2.0,
-          "total": 3.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "19": {
           "breakfast": 0.0,
-          "lunch": 2.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 2.0
+          "total": 0.0
         },
         "20": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "21": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "22": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "24": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "26": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "27": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "28": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "29": {
           "breakfast": 0.0,
@@ -1181,9 +1181,9 @@
         },
         "30": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -1192,29 +1192,29 @@
           "total": 0.0
         }
       },
-      "total_meals": 54.0,
-      "personal_cost": 3699.77,
-      "deposit": 2400.0,
-      "balance": -1299.77,
+      "total_meals": 4.0,
+      "personal_cost": 1001.86,
+      "deposit": 0.0,
+      "balance": -1001.86,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 230.6909090909091,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Nafiz",
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "2": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "3": {
           "breakfast": 0.0,
@@ -1224,21 +1224,21 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "5": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
@@ -1248,141 +1248,141 @@
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "9": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "10": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "11": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "12": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "13": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "14": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "15": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "18": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "19": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "20": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "21": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "22": {
-          "breakfast": 1.0,
-          "lunch": 2.0,
-          "dinner": 2.0,
-          "total": 4.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "24": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "26": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "27": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "28": {
-          "breakfast": 1.0,
+          "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.5
+          "dinner": 0.0,
+          "total": 0.0
         },
         "29": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "30": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -1391,29 +1391,29 @@
           "total": 0.0
         }
       },
-      "total_meals": 50.0,
-      "personal_cost": 3312.11,
-      "deposit": 3000.0,
-      "balance": -312.11,
+      "total_meals": 4.0,
+      "personal_cost": 1001.86,
+      "deposit": 0.0,
+      "balance": -1001.86,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 41.09090909090909,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Rabbi",
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "2": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "3": {
           "breakfast": 0.0,
@@ -1423,33 +1423,33 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "5": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "9": {
           "breakfast": 0.0,
@@ -1458,130 +1458,130 @@
           "total": 0.0
         },
         "10": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "11": {
-          "breakfast": 1.0,
+          "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.5
+          "dinner": 0.0,
+          "total": 0.0
         },
         "12": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "13": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "14": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "15": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
-          "breakfast": 1.0,
+          "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.5
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "18": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "19": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "20": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "21": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "22": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.0
+          "dinner": 0.0,
+          "total": 0.0
         },
         "24": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "26": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "27": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "28": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "29": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "30": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -1590,14 +1590,14 @@
           "total": 0.0
         }
       },
-      "total_meals": 50.5,
-      "personal_cost": 3526.46,
-      "deposit": 3000.0,
-      "balance": -526.46,
+      "total_meals": 4.0,
+      "personal_cost": 1001.86,
+      "deposit": 0.0,
+      "balance": -1001.86,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 230.6909090909091,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Sabuj",
@@ -1611,8 +1611,8 @@
         "2": {
           "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "dinner": 1.0,
+          "total": 1.0
         },
         "3": {
           "breakfast": 0.0,
@@ -1622,81 +1622,81 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "5": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 2.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 2.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "8": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "9": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "10": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "11": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "12": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "13": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "14": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "15": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "16": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
           "breakfast": 0.0,
@@ -1705,46 +1705,46 @@
           "total": 0.0
         },
         "18": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
-        },
-        "19": {
-          "breakfast": 1.0,
+          "breakfast": 0.0,
           "lunch": 0.0,
           "dinner": 0.0,
-          "total": 0.5
+          "total": 0.0
+        },
+        "19": {
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "20": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "21": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "22": {
           "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 1.0,
-          "total": 1.0
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "24": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "25": {
           "breakfast": 0.0,
@@ -1760,43 +1760,43 @@
         },
         "27": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "28": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "29": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 6.0,
-          "total": 7.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "30": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 5.0,
-          "total": 6.0
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
           "lunch": 0.0,
-          "dinner": 6.5,
-          "total": 6.5
+          "dinner": 0.0,
+          "total": 0.0
         }
       },
-      "total_meals": 53.5,
-      "personal_cost": 3485.41,
-      "deposit": 4650.0,
-      "balance": 1164.59,
+      "total_meals": 1.0,
+      "personal_cost": 726.71,
+      "deposit": 0.0,
+      "balance": -726.71,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 41.09090909090909,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Sohan",
@@ -1989,13 +1989,13 @@
         }
       },
       "total_meals": 0.0,
-      "personal_cost": 184.27,
+      "personal_cost": 0.0,
       "deposit": 0.0,
-      "balance": -184.27,
+      "balance": 0.0,
       "khalar": 0.0,
       "gas": 0.0,
-      "electricity": 41.09090909090909,
-      "wifi": 143.1818181818182
+      "electricity": 0.0,
+      "wifi": 0.0
     },
     {
       "name": "Tanha",
@@ -2201,15 +2201,15 @@
       "days": {
         "1": {
           "breakfast": 0.0,
-          "lunch": 0.0,
+          "lunch": 1.0,
           "dinner": 0.0,
-          "total": 0.0
+          "total": 1.0
         },
         "2": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "3": {
           "breakfast": 0.0,
@@ -2219,81 +2219,81 @@
         },
         "4": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "5": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "6": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "7": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "9": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "10": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "11": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "12": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "13": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 0.0,
-          "total": 1.0
-        },
-        "14": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 0.0,
-          "total": 1.5
-        },
-        "15": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
-        },
-        "16": {
-          "breakfast": 1.0,
           "lunch": 0.0,
           "dinner": 0.0,
-          "total": 0.5
+          "total": 0.0
+        },
+        "14": {
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
+        },
+        "15": {
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
+        },
+        "16": {
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "17": {
           "breakfast": 0.0,
@@ -2302,82 +2302,82 @@
           "total": 0.0
         },
         "18": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "19": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "20": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "21": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "22": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "23": {
           "breakfast": 0.0,
-          "lunch": 1.0,
-          "dinner": 0.0,
-          "total": 1.0
-        },
-        "24": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
-        },
-        "25": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 0.0,
-          "total": 1.5
-        },
-        "26": {
-          "breakfast": 1.0,
           "lunch": 0.0,
           "dinner": 0.0,
-          "total": 0.5
+          "total": 0.0
+        },
+        "24": {
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
+        },
+        "25": {
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
+        },
+        "26": {
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "27": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "28": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
+          "breakfast": 0.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.5
+          "total": 0.0
         },
         "29": {
-          "breakfast": 1.0,
-          "lunch": 1.0,
-          "dinner": 1.0,
-          "total": 2.5
+          "breakfast": 0.0,
+          "lunch": 0.0,
+          "dinner": 0.0,
+          "total": 0.0
         },
         "30": {
           "breakfast": 0.0,
-          "lunch": 1.0,
+          "lunch": 0.0,
           "dinner": 0.0,
-          "total": 1.0
+          "total": 0.0
         },
         "31": {
           "breakfast": 0.0,
@@ -2386,166 +2386,34 @@
           "total": 0.0
         }
       },
-      "total_meals": 37.0,
-      "personal_cost": 2857.99,
-      "deposit": 3000.0,
-      "balance": 142.01,
+      "total_meals": 3.0,
+      "personal_cost": 910.14,
+      "deposit": 0.0,
+      "balance": -910.14,
       "khalar": 420.0,
-      "gas": 220.0,
-      "electricity": 230.6909090909091,
-      "wifi": 143.1818181818182
+      "gas": 215.0,
+      "electricity": 0.0,
+      "wifi": 0.0
     }
   ],
   "bazar": [
     {
-      "date": "2026-11-04",
-      "cost": 610.0,
-      "person": "Sabuj, shohan",
-      "items": "mas, lao, packet"
+      "date": "2026-12-01",
+      "cost": 970.0,
+      "person": "Arian, Alamin",
+      "items": "Murgi,Mach,SHobji,Peaj,Kancha Jhaletc"
     },
     {
-      "date": "2026-11-05",
-      "cost": 50.0,
-      "person": "Dedar",
-      "items": "vim bar, Kancha morich"
+      "date": "2026-12-01",
+      "cost": 2220.0,
+      "person": "Arian",
+      "items": "Enamul Vai __Chal,Dim,Peaj,Alu,Roshun,Moshla"
     },
     {
-      "date": "2026-11-06",
-      "cost": 4000.0,
-      "person": "Arafat, Durjoy",
-      "items": "vai, chal 1520tk, dhonia gura 20, jhal 45, salt 80, oil 945, gosh 1000, chorbi 100, kola 40, fulkopy 65,  chal 180, chal 1 b"
-    },
-    {
-      "date": "2026-11-07",
-      "cost": 1120.0,
-      "person": "Rabbi",
-      "items": "Mangsho, Eggs"
-    },
-    {
-      "date": "2026-11-07",
-      "cost": 25.0,
-      "person": "Al amin",
-      "items": "Shak"
-    },
-    {
-      "date": "2026-11-10",
-      "cost": 150.0,
-      "person": "sohan",
-      "items": "dal , vim"
-    },
-    {
-      "date": "2026-11-11",
-      "cost": 2600.0,
-      "person": "Al amin,Arean",
-      "items": "list ace"
-    },
-    {
-      "date": "2026-11-11",
-      "cost": 100.0,
-      "person": "Sabuj",
-      "items": "Shobji"
-    },
-    {
-      "date": "2026-11-12",
+      "date": "2026-12-02",
       "cost": 20.0,
-      "person": "sohan",
-      "items": "morich gura"
-    },
-    {
-      "date": "2026-11-13",
-      "cost": 250.0,
-      "person": "Sabuj Hossain",
-      "items": "Oil, Dal"
-    },
-    {
-      "date": "2026-11-13",
-      "cost": 1480.0,
-      "person": "alamin , arian",
-      "items": "manso 1000, chorbi 100 , sukna moris 50 , gura moris 50, sobji 90 , jira 50 , gorom mosla 50, lobon 40, dal 50,"
-    },
-    {
-      "date": "2026-11-14",
-      "cost": 345.0,
-      "person": "sohan",
-      "items": "chal,dal"
-    },
-    {
-      "date": "2026-11-14",
-      "cost": 2465.0,
-      "person": "sohan",
-      "items": "chal, oil"
-    },
-    {
-      "date": "2026-11-15",
-      "cost": 270.0,
-      "person": "Sabuj",
-      "items": "shobji, kancha morich, shukna morich, vimbar"
-    },
-    {
-      "date": "2026-11-15",
-      "cost": 1010.0,
-      "person": "Sabuj",
-      "items": "Holud gura3, Morichgura3, alu11kg, egg 2cage"
-    },
-    {
-      "date": "2026-11-17",
-      "cost": 710.0,
       "person": "Durjoy",
-      "items": "listed Whatsapp"
-    },
-    {
-      "date": "2026-11-18",
-      "cost": 743.0,
-      "person": "Khala",
-      "items": "egg, chal 1.5, dal"
-    },
-    {
-      "date": "2026-11-20",
-      "cost": 550.0,
-      "person": "Sabuj",
-      "items": "Murgi"
-    },
-    {
-      "date": "2026-11-21",
-      "cost": 100.0,
-      "person": "Sabuj Hossain",
-      "items": "Gorom Moshla, Zira"
-    },
-    {
-      "date": "2026-11-22",
-      "cost": 1460.0,
-      "person": "Tanjim",
-      "items": "Mas, Mangsho, Shobji"
-    },
-    {
-      "date": "2026-11-22",
-      "cost": 2940.0,
-      "person": "Dedar",
-      "items": "chal, oil, dal, peaj, roshun, vim, ..."
-    },
-    {
-      "date": "2026-11-26",
-      "cost": 400.0,
-      "person": "Sabuj , Arean",
-      "items": "Murgi, shohji, kancha morich"
-    },
-    {
-      "date": "2026-11-28",
-      "cost": 600.0,
-      "person": "Durjoy",
-      "items": "Egg, Alu, moshla, shobji, fish"
-    },
-    {
-      "date": "2026-11-28",
-      "cost": 70.0,
-      "person": "Khala",
-      "items": "solt, zira"
-    },
-    {
-      "date": "26-11-04",
-      "cost": 1700.0,
-      "person": "Sabuj, shohan",
-      "items": "Dal, peaj, roshun, oil, dim, gorom moshla..."
+      "items": "Vim"
     }
   ]
 }
