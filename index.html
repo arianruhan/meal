@@ -382,11 +382,11 @@
   <div class="inner">
     <div>
       <p class="brand-eyebrow"> Baharam Uncle Mess </p>
-      <h1> November 2026 </h1>
+      <h1> December 2026 </h1>
     </div>
     <div class="status">
       <div><span class="dot"></span><span id="lastUpdated">loading…</span></div>
-      <div id="nextRefresh">next auto-refresh in —</div>
+      <div id="nextRefresh">Next auto-refresh in —</div>
       <button id="refreshBtn" type="button">Refresh now</button>
     </div>
   </div>
@@ -446,10 +446,10 @@ function fmtTk(n){
 function fmtRelative(iso){
   const d = new Date(iso);
   const diffMin = Math.round((Date.now() - d.getTime())/60000);
-  if (diffMin < 1) return "updated just now";
-  if (diffMin < 60) return `updated ${diffMin} min ago`;
+  if (diffMin < 1) return "Udated just now";
+  if (diffMin < 60) return `Updated ${diffMin} min ago`;
   const h = Math.floor(diffMin/60);
-  return `updated ${h}h ${diffMin%60}m ago`;
+  return `Updated ${h}h ${diffMin%60}m ago`;
 }
 
 function renderStats(data){
@@ -486,6 +486,21 @@ function renderStats(data){
       <div class="value ${data.current_balance < 0 ? 'due' : 'credit'}">৳${fmtTk(Math.abs(data.current_balance))}</div>
       <div class="sub">mess treasury on hand</div>
     </div>
+    <div class="stat">
+      <div class="label">Wifi Bill</div>
+      <div class="value ${data.wifi_bill}</div>
+      <div class="sub">This Month Wifi Bill</div>
+    </div>
+    <div class="stat">
+      <div class="label">Gas Bill</div>
+      <div class="value ${data.total_gas_bill}</div>
+      <div class="sub">This Month Gas Bill</div>
+    </div>
+        <div class="stat">
+      <div class="label">Electricity Bill</div>
+      <div class="value ${data.electricity_total}</div>
+      <div class="sub">This Month Electricity Bill</div>
+    </div>
   `;
 }
 
@@ -510,7 +525,7 @@ function renderLedger(data){
       .filter(([,v]) => v.total > 0)
       .sort((a,b) => Number(a[0]) - Number(b[0]));
     const dayChips = days.length
-      ? days.map(([d,v]) => `<div class="day-chip has-meal"><span class="d">Nov ${d}</span><span class="t">${dayLabel(v)} · ${v.total}</span></div>`).join('')
+      ? days.map(([d,v]) => `<div class="day-chip has-meal"><span class="d">Dec ${d}</span><span class="t">${dayLabel(v)} · ${v.total}</span></div>`).join('')
       : `<span class="breakdown-note">No meals recorded yet.</span>`;
     return `
       <tr class="row-toggle" data-target="${rowId}" tabindex="0">
