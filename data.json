@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-06T05:43:32.350791+00:00",
+  "generated_at": "2026-12-06T15:12:03.092629+00:00",
   "meal_rate": 57.6966,
   "grand_total_meal": 89.0,
   "total_bazar_cost": 5135.0,
   "total_deposit": 16000.0,
-  "total_due": 4515.0,
+  "total_due": 3675.0,
   "current_balance": 8715.0,
   "people": [
     {
@@ -198,11 +198,11 @@
         }
       },
       "total_meals": 9.0,
-      "personal_cost": 1154.27,
+      "personal_cost": 1118.44,
       "deposit": 0.0,
-      "balance": -1154.27,
+      "balance": -1118.44,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -397,11 +397,11 @@
         }
       },
       "total_meals": 10.0,
-      "personal_cost": 1211.97,
+      "personal_cost": 1176.13,
       "deposit": 2500.0,
-      "balance": 1288.03,
+      "balance": 1323.87,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -596,11 +596,11 @@
         }
       },
       "total_meals": 11.5,
-      "personal_cost": 1298.51,
+      "personal_cost": 1262.68,
       "deposit": 0.0,
-      "balance": -1298.51,
+      "balance": -1262.68,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -795,11 +795,11 @@
         }
       },
       "total_meals": 9.0,
-      "personal_cost": 1154.27,
+      "personal_cost": 1118.44,
       "deposit": 3459.0,
-      "balance": 2304.73,
+      "balance": 2340.56,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -994,11 +994,11 @@
         }
       },
       "total_meals": 10.0,
-      "personal_cost": 1211.97,
+      "personal_cost": 1176.13,
       "deposit": 1000.0,
-      "balance": -211.97,
+      "balance": -176.13,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -1193,11 +1193,11 @@
         }
       },
       "total_meals": 9.0,
-      "personal_cost": 1154.27,
+      "personal_cost": 1118.44,
       "deposit": 0.0,
-      "balance": -1154.27,
+      "balance": -1118.44,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -1392,11 +1392,11 @@
         }
       },
       "total_meals": 10.0,
-      "personal_cost": 1211.97,
+      "personal_cost": 1176.13,
       "deposit": 3200.0,
-      "balance": 1988.03,
+      "balance": 2023.87,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -1989,11 +1989,11 @@
         }
       },
       "total_meals": 9.0,
-      "personal_cost": 1154.27,
+      "personal_cost": 1118.44,
       "deposit": 2000.0,
-      "balance": 845.73,
+      "balance": 881.56,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -2188,11 +2188,11 @@
         }
       },
       "total_meals": 5.0,
-      "personal_cost": 923.48,
+      "personal_cost": 887.65,
       "deposit": 2000.0,
-      "balance": 1076.52,
+      "balance": 1112.35,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -2387,11 +2387,11 @@
         }
       },
       "total_meals": 0.0,
-      "personal_cost": 0.0,
+      "personal_cost": 599.17,
       "deposit": 0.0,
-      "balance": 0.0,
-      "khalar": 0.0,
-      "gas": 0.0,
+      "balance": -599.17,
+      "khalar": 420.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -2586,11 +2586,11 @@
         }
       },
       "total_meals": 0.0,
-      "personal_cost": 0.0,
+      "personal_cost": 599.17,
       "deposit": 0.0,
-      "balance": 0.0,
-      "khalar": 0.0,
-      "gas": 0.0,
+      "balance": -599.17,
+      "khalar": 420.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -2785,11 +2785,11 @@
         }
       },
       "total_meals": 6.5,
-      "personal_cost": 1010.03,
+      "personal_cost": 974.19,
       "deposit": 1841.0,
-      "balance": 830.97,
+      "balance": 866.81,
       "khalar": 420.0,
-      "gas": 215.0,
+      "gas": 179.16666666666666,
       "electricity": 0.0,
       "wifi": 0.0
     }
