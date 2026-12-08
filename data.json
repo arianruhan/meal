@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08T15:19:03.999702+00:00",
-  "meal_rate": 62.6007,
-  "grand_total_meal": 136.5,
-  "total_bazar_cost": 8545.0,
+  "generated_at": "2026-12-08T20:46:18.842661+00:00",
+  "meal_rate": 62.7619,
+  "grand_total_meal": 157.5,
+  "total_bazar_cost": 9885.0,
   "total_deposit": 16000.0,
-  "total_due": 265.0,
-  "current_balance": 5305.0,
+  "total_due": -1075.0,
+  "current_balance": 3965.0,
   "people": [
     {
       "name": "Al-Amin",
@@ -54,9 +54,9 @@
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 0.0,
+          "lunch": 1.0,
           "dinner": 0.0,
-          "total": 0.0
+          "total": 1.0
         },
         "9": {
           "breakfast": 0.0,
@@ -197,10 +197,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 13.5,
-      "personal_cost": 1444.28,
+      "total_meals": 14.5,
+      "personal_cost": 1509.21,
       "deposit": 0.0,
-      "balance": -1444.28,
+      "balance": -1509.21,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -252,10 +252,10 @@
           "total": 2.5
         },
         "8": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "9": {
           "breakfast": 0.0,
@@ -396,10 +396,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 15.0,
-      "personal_cost": 1538.18,
+      "total_meals": 17.5,
+      "personal_cost": 1697.5,
       "deposit": 2500.0,
-      "balance": 961.82,
+      "balance": 802.5,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -452,9 +452,9 @@
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "9": {
           "breakfast": 0.0,
@@ -595,10 +595,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 15.0,
-      "personal_cost": 1538.18,
+      "total_meals": 17.0,
+      "personal_cost": 1666.12,
       "deposit": 0.0,
-      "balance": -1538.18,
+      "balance": -1666.12,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -650,10 +650,10 @@
           "total": 2.5
         },
         "8": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 2.0,
+          "total": 3.5
         },
         "9": {
           "breakfast": 0.0,
@@ -794,10 +794,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 14.0,
-      "personal_cost": 1475.58,
+      "total_meals": 17.5,
+      "personal_cost": 1697.5,
       "deposit": 3459.0,
-      "balance": 1983.42,
+      "balance": 1761.5,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -849,10 +849,10 @@
           "total": 2.5
         },
         "8": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "9": {
           "breakfast": 0.0,
@@ -993,10 +993,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 15.0,
-      "personal_cost": 1538.18,
+      "total_meals": 17.5,
+      "personal_cost": 1697.5,
       "deposit": 1000.0,
-      "balance": -538.18,
+      "balance": -697.5,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -1193,9 +1193,9 @@
         }
       },
       "total_meals": 13.0,
-      "personal_cost": 1412.98,
+      "personal_cost": 1415.07,
       "deposit": 0.0,
-      "balance": -1412.98,
+      "balance": -1415.07,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -1247,10 +1247,10 @@
           "total": 2.5
         },
         "8": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 2.0,
+          "total": 3.5
         },
         "9": {
           "breakfast": 0.0,
@@ -1391,410 +1391,12 @@
           "total": 0.0
         }
       },
-      "total_meals": 15.0,
-      "personal_cost": 1538.18,
+      "total_meals": 18.5,
+      "personal_cost": 1760.26,
       "deposit": 3200.0,
-      "balance": 1661.82,
+      "balance": 1439.74,
       "khalar": 420.0,
       "gas": 179.16666666666666,
-      "electricity": 0.0,
-      "wifi": 0.0
-    },
-    {
-      "name": "Null",
-      "days": {
-        "1": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "2": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "3": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "4": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "5": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "6": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "7": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "8": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "10": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "11": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "12": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "13": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "14": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "15": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "16": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "17": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "18": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "19": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "20": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "21": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "22": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "23": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "24": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "25": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "26": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "27": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "28": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "29": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "30": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "31": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        }
-      },
-      "total_meals": 0.0,
-      "personal_cost": 0.0,
-      "deposit": 0.0,
-      "balance": 0.0,
-      "khalar": 0.0,
-      "gas": 0.0,
-      "electricity": 0.0,
-      "wifi": 0.0
-    },
-    {
-      "name": "Null",
-      "days": {
-        "1": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "2": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "3": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "4": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "5": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "6": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "7": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "8": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "10": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "11": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "12": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "13": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "14": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "15": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "16": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "17": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "18": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "19": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "20": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "21": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "22": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "23": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "24": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "25": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "26": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "27": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "28": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "29": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "30": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        },
-        "31": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
-        }
-      },
-      "total_meals": 0.0,
-      "personal_cost": 0.0,
-      "deposit": 0.0,
-      "balance": 0.0,
-      "khalar": 0.0,
-      "gas": 0.0,
       "electricity": 0.0,
       "wifi": 0.0
     },
@@ -1844,10 +1446,10 @@
           "total": 2.5
         },
         "8": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
+          "breakfast": 1.0,
+          "lunch": 1.0,
           "dinner": 0.0,
-          "total": 0.0
+          "total": 1.5
         },
         "9": {
           "breakfast": 0.0,
@@ -1988,10 +1590,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 14.0,
-      "personal_cost": 1475.58,
+      "total_meals": 15.5,
+      "personal_cost": 1571.98,
       "deposit": 2000.0,
-      "balance": 524.42,
+      "balance": 428.02,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -2044,9 +1646,9 @@
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 0.0,
+          "lunch": 1.0,
           "dinner": 0.0,
-          "total": 0.0
+          "total": 1.0
         },
         "9": {
           "breakfast": 0.0,
@@ -2187,10 +1789,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 8.0,
-      "personal_cost": 1099.97,
+      "total_meals": 9.0,
+      "personal_cost": 1164.02,
       "deposit": 2000.0,
-      "balance": 900.03,
+      "balance": 835.98,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -2441,10 +2043,10 @@
           "total": 2.5
         },
         "8": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "9": {
           "breakfast": 0.0,
@@ -2585,10 +2187,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 4.5,
-      "personal_cost": 880.87,
+      "total_meals": 7.0,
+      "personal_cost": 1038.5,
       "deposit": 0.0,
-      "balance": -880.87,
+      "balance": -1038.5,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -2641,9 +2243,9 @@
         },
         "8": {
           "breakfast": 0.0,
-          "lunch": 0.0,
+          "lunch": 1.0,
           "dinner": 0.0,
-          "total": 0.0
+          "total": 1.0
         },
         "9": {
           "breakfast": 0.0,
@@ -2784,10 +2386,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 9.5,
-      "personal_cost": 1193.87,
+      "total_meals": 10.5,
+      "personal_cost": 1258.17,
       "deposit": 1841.0,
-      "balance": 647.13,
+      "balance": 582.83,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -2848,6 +2450,12 @@
       "cost": 1790.0,
       "person": "Arian",
       "items": "Enamul Vai__Chal,ALu,Peaj"
+    },
+    {
+      "date": "2026-12-08",
+      "cost": 1340.0,
+      "person": "Arian",
+      "items": "Mangsho ২.৫ KG 430 TK ,Fish 3KG  540 TK ,Begun  40TK ,Tomato 40TK,Shim 40 TK,Pepe 30 TK,মাছ কাটা 50TK, (Holud er Gura, Dal,Gorom Moshla 170TK)"
     }
   ]
 }
