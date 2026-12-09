@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-09T13:14:07.657448+00:00",
-  "meal_rate": 62.7619,
-  "grand_total_meal": 157.5,
+  "generated_at": "2026-12-09T18:27:32.124601+00:00",
+  "meal_rate": 54.4628,
+  "grand_total_meal": 181.5,
   "total_bazar_cost": 9885.0,
-  "total_deposit": 16000.0,
-  "total_due": -1075.0,
-  "current_balance": 3965.0,
+  "total_deposit": 18500.0,
+  "total_due": 1425.0,
+  "current_balance": 6465.0,
   "people": [
     {
       "name": "Al-Amin",
@@ -60,9 +60,9 @@
         },
         "9": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "10": {
           "breakfast": 0.0,
@@ -197,10 +197,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 14.5,
-      "personal_cost": 1509.21,
+      "total_meals": 16.5,
+      "personal_cost": 1497.8,
       "deposit": 0.0,
-      "balance": -1509.21,
+      "balance": -1497.8,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -258,10 +258,10 @@
           "total": 2.5
         },
         "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "10": {
           "breakfast": 0.0,
@@ -396,10 +396,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 17.5,
-      "personal_cost": 1697.5,
+      "total_meals": 20.0,
+      "personal_cost": 1688.42,
       "deposit": 2500.0,
-      "balance": 802.5,
+      "balance": 811.58,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -457,10 +457,10 @@
           "total": 2.0
         },
         "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
+          "breakfast": 1.0,
+          "lunch": 2.0,
           "dinner": 0.0,
-          "total": 0.0
+          "total": 2.5
         },
         "10": {
           "breakfast": 0.0,
@@ -595,10 +595,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 17.0,
-      "personal_cost": 1666.12,
+      "total_meals": 19.5,
+      "personal_cost": 1661.19,
       "deposit": 0.0,
-      "balance": -1666.12,
+      "balance": -1661.19,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -656,10 +656,10 @@
           "total": 3.5
         },
         "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "10": {
           "breakfast": 0.0,
@@ -794,10 +794,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 17.5,
-      "personal_cost": 1697.5,
+      "total_meals": 20.0,
+      "personal_cost": 1688.42,
       "deposit": 3459.0,
-      "balance": 1761.5,
+      "balance": 1770.58,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -855,10 +855,10 @@
           "total": 2.5
         },
         "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "10": {
           "breakfast": 0.0,
@@ -993,10 +993,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 17.5,
-      "personal_cost": 1697.5,
+      "total_meals": 20.0,
+      "personal_cost": 1688.42,
       "deposit": 1000.0,
-      "balance": -697.5,
+      "balance": -688.42,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -1055,9 +1055,9 @@
         },
         "9": {
           "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.0
         },
         "10": {
           "breakfast": 0.0,
@@ -1192,10 +1192,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 13.0,
-      "personal_cost": 1415.07,
+      "total_meals": 15.0,
+      "personal_cost": 1416.11,
       "deposit": 0.0,
-      "balance": -1415.07,
+      "balance": -1416.11,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -1253,10 +1253,10 @@
           "total": 3.5
         },
         "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "10": {
           "breakfast": 0.0,
@@ -1391,10 +1391,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 18.5,
-      "personal_cost": 1760.26,
+      "total_meals": 21.0,
+      "personal_cost": 1742.89,
       "deposit": 3200.0,
-      "balance": 1439.74,
+      "balance": 1457.11,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -1452,10 +1452,10 @@
           "total": 1.5
         },
         "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "10": {
           "breakfast": 0.0,
@@ -1590,10 +1590,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 15.5,
-      "personal_cost": 1571.98,
+      "total_meals": 18.0,
+      "personal_cost": 1579.5,
       "deposit": 2000.0,
-      "balance": 428.02,
+      "balance": 420.5,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -1652,9 +1652,9 @@
         },
         "9": {
           "breakfast": 0.0,
-          "lunch": 0.0,
+          "lunch": 1.0,
           "dinner": 0.0,
-          "total": 0.0
+          "total": 1.0
         },
         "10": {
           "breakfast": 0.0,
@@ -1789,10 +1789,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 9.0,
-      "personal_cost": 1164.02,
+      "total_meals": 10.0,
+      "personal_cost": 1143.79,
       "deposit": 2000.0,
-      "balance": 835.98,
+      "balance": 856.21,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -2049,10 +2049,10 @@
           "total": 2.5
         },
         "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
-          "dinner": 0.0,
-          "total": 0.0
+          "breakfast": 1.0,
+          "lunch": 1.0,
+          "dinner": 1.0,
+          "total": 2.5
         },
         "10": {
           "breakfast": 0.0,
@@ -2187,10 +2187,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 7.0,
-      "personal_cost": 1038.5,
-      "deposit": 0.0,
-      "balance": -1038.5,
+      "total_meals": 9.5,
+      "personal_cost": 1116.56,
+      "deposit": 2500.0,
+      "balance": 1383.44,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
@@ -2248,10 +2248,10 @@
           "total": 1.0
         },
         "9": {
-          "breakfast": 0.0,
-          "lunch": 0.0,
+          "breakfast": 1.0,
+          "lunch": 1.0,
           "dinner": 0.0,
-          "total": 0.0
+          "total": 1.5
         },
         "10": {
           "breakfast": 0.0,
@@ -2386,10 +2386,10 @@
           "total": 0.0
         }
       },
-      "total_meals": 10.5,
-      "personal_cost": 1258.17,
+      "total_meals": 12.0,
+      "personal_cost": 1252.72,
       "deposit": 1841.0,
-      "balance": 582.83,
+      "balance": 588.28,
       "khalar": 420.0,
       "gas": 179.16666666666666,
       "electricity": 0.0,
