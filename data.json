@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T16:14:29.631108+00:00",
+  "generated_at": "2026-12-11T16:16:30.338988+00:00",
   "meal_rate": 51.2731,
   "grand_total_meal": 216.0,
   "total_bazar_cost": 11075.0,
@@ -2461,7 +2461,7 @@
       "date": "2026-12-11",
       "cost": 1190.0,
       "person": "Alamin",
-      "items": "Gorur Mangsho,Chorbi"
+      "items": "Gorur Mangsho,Chorbi ,Roshun,Jhal,Dal"
     }
   ]
 }
